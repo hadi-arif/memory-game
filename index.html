@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Memory Game</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=DM+Sans:wght@400;500;700&display=swap"
+            rel="stylesheet"
+        />
+        <link rel="stylesheet" href="style.css" />
+        <script src="https://cdn.jsdelivr.net/npm/p5@1.9.2/lib/p5.js"></script>
+        <script src="sketch.js"></script>
+    </head>
+    <body>
+        <main class="app">
+            <header class="top">
+                <h1>Memory Game</h1>
+                <p class="hint">Temukan 8 pasang gambar yang sama.</p>
+            </header>
+
+            <section class="stats" aria-label="Skor">
+                <div class="stat">
+                    <span class="label">Langkah</span>
+                    <span class="value" id="moves">0</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Waktu</span>
+                    <span class="value" id="time">0:00</span>
+                </div>
+                <div class="stat">
+                    <span class="label">Terbaik</span>
+                    <span class="value" id="best">-</span>
+                </div>
+                <button class="btn" id="restart" type="button">Main ulang</button>
+            </section>
+
+            <div class="stage" id="game">
+                <div class="win" id="win" role="dialog" aria-labelledby="win-title">
+                    <div class="win-card">
+                        <h2 id="win-title">Congratulations</h2>
+                        <dl class="win-stats">
+                            <div>
+                                <dt>Langkah</dt>
+                                <dd id="win-moves">0</dd>
+                            </div>
+                            <div>
+                                <dt>Waktu</dt>
+                                <dd id="win-time">0:00</dd>
+                            </div>
+                        </dl>
+                        <p class="win-note" id="win-note" aria-live="polite"></p>
+                        <button class="btn" id="again" type="button">Main lagi</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>

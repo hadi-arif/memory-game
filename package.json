@@ -1,0 +1,16 @@
+{
+    "name": "memory-game",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "mocha",
+        "start": "npx --yes serve ."
+    },
+    "author": "Dito B Prasetio",
+    "license": "ISC",
+    "dependencies": {
+        "chai": "^4.4.1",
+        "mocha": "^10.4.0"
+    }
+}
